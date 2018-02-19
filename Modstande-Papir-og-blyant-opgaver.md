@@ -32,5 +32,4 @@ Mange modstande har deres elektriske modstand påtrykt som farvede striber, rund
 9 =
 ```
 
- 
 
