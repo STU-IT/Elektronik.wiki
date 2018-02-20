@@ -1,5 +1,5 @@
 ## Måling af Strømstyrke
-Forklar, trin for trin, hvordan man beregner størrelsen på strømstyrken, som vil løbe igennem modstanden i dette kredsløb:
+Forklar, trin for trin, hvordan man beregner størrelsen på strømstyrken, som vil løbe igennem modstanden i dette kredsløb:  
 ![curcuit, 12v batteri 470 ohms modstand](https://sub.allaboutcircuits.com/images/quiz/00081x01.png)
 
 ## Beregn modstand
